@@ -1,0 +1,11 @@
+{
+    "input": "<project>/doc/sample_sheet.csv",
+    "outdir": "data",
+    "fasta": "<reference>/Arabidopsis-thaliana/TAIR12/fasta/GCA_978657495.1_TAIR12_genomic.fna.gz",
+    "gtf": "<reference>/Arabidopsis-thaliana/TAIR12/gff/GCA_978657495.1_TAIR12_genomic.gtf.gz",
+    "remove_ribo_rna": true,
+    "pseudo_aligner": "salmon",
+    "extra_salmon_quant_args": "--dumpEq --numGibbsSamples 30 --gcBias --seqBias --posBias",
+    "save_non_ribo_reads": true,
+    "skip_alignment": true
+}
