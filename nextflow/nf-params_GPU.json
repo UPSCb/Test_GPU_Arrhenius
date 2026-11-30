@@ -1,0 +1,13 @@
+{
+    "input": "doc/sample_sheet.csv",
+    "outdir": "data/results_GPU",
+    "fasta": "data/reference/TAIR12/fasta/GCA_978657495.1_TAIR12_genomic.fna.gz",
+    "gtf": "data/reference/TAIR12/gff/GCA_978657495.1_TAIR12_genomic.gtf.gz",
+    "remove_ribo_rna": true,
+    "save_non_ribo_reads": true,
+    "skip_pseudo_alignment": true,
+    "skip_stringtie": false,
+    "use_parabricks_star": true,
+    "use_gpu_ribodetector": true,
+    "ribo_removal_tool": "ribodetector"
+}

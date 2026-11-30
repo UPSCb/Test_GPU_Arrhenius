@@ -1,0 +1,35 @@
+Bootstrap: docker
+From: mambaorg/micromamba:2.3.0
+
+# RiboDetector (GPU build) for the Arrhenius GPU partition (NVIDIA GH200, aarch64).
+# Build this ON A GPU NODE so the arm64 variant of the base image is used:
+#   apptainer build ribodetector_0.3.3_cu126_arm64.sif ribodetector_gpu_arm64.def
+#
+# Same RiboDetector version as nf-core/rnaseq 3.28.0 (0.3.3). The CUDA stack is newer than the
+# module's x86 GPU image (CUDA 11.2 has no Hopper/sm_90 support and no aarch64 build).
+
+%labels
+    Description RiboDetector 0.3.3 + PyTorch 2.7.1 (CUDA 12.6) for linux/arm64 (GH200)
+
+%post
+    export MAMBA_ROOT_PREFIX=/opt/conda
+    # No driver is visible during the build, so tell the solver which CUDA to target
+    export CONDA_OVERRIDE_CUDA=12.6
+
+    micromamba install -y -p /opt/conda \
+        -c conda-forge -c bioconda --override-channels \
+        "bioconda::ribodetector=0.3.3" \
+        "conda-forge::pytorch-gpu=2.7.1" \
+        "conda-forge::cuda-version=12.6" \
+        "conda-forge::procps-ng"
+    micromamba clean --all --yes
+
+%environment
+    export MAMBA_ROOT_PREFIX=/opt/conda
+    export PATH=/opt/conda/bin:$PATH
+
+%test
+    export PATH=/opt/conda/bin:$PATH
+    test "$(uname -m)" = "aarch64"
+    ribodetector --version
+    python -c "import torch; print('torch', torch.__version__, 'CUDA', torch.version.cuda)"
