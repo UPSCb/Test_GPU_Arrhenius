@@ -1,11 +1,12 @@
 {
-    "input": "<project>/doc/sample_sheet.csv",
-    "outdir": "data",
-    "fasta": "<reference>/Arabidopsis-thaliana/TAIR12/fasta/GCA_978657495.1_TAIR12_genomic.fna.gz",
-    "gtf": "<reference>/Arabidopsis-thaliana/TAIR12/gff/GCA_978657495.1_TAIR12_genomic.gtf.gz",
+    "input": "doc/sample_sheet.csv",
+    "outdir": "data/results_CPU",
+    "fasta": "data/reference/TAIR12/fasta/GCA_978657495.1_TAIR12_genomic.fna.gz",
+    "gtf": "data/reference/TAIR12/gff/GCA_978657495.1_TAIR12_genomic.gtf.gz",
     "remove_ribo_rna": true,
-    "pseudo_aligner": "salmon",
-    "extra_salmon_quant_args": "--dumpEq --numGibbsSamples 30 --gcBias --seqBias --posBias",
     "save_non_ribo_reads": true,
-    "skip_alignment": true
+    "skip_pseudo_alignment": true,
+    "save_reference": true,
+    "ribo_removal_tool": "sortmerna",
+    "skip_qc": true
 }

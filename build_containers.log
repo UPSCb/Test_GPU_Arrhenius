@@ -1,0 +1,408 @@
+INFO:    User not listed in /etc/subuid, trying root-mapped namespace
+INFO:    The %post section will be run under the fakeroot command
+WARNING: SINGULARITY_CACHEDIR and APPTAINER_CACHEDIR have different values, using the latter
+WARNING: 'nodev' mount option set on /nobackup/proj/disk, it could be a source of failure during build process
+INFO:    Starting build...
+INFO:    Fetching OCI image...
+INFO:    Extracting OCI image...
+INFO:    Inserting Apptainer configuration...
+INFO:    Running post scriptlet
++ export MAMBA_ROOT_PREFIX=/opt/conda
++ export CONDA_OVERRIDE_CUDA=12.6
++ micromamba install -y -p /opt/conda -c conda-forge -c bioconda --override-channels bioconda::ribodetector=0.3.3 conda-forge::pytorch-gpu=2.7.1 conda-forge::cuda-version=12.6 conda-forge::procps-ng
+
+
+Transaction
+
+  Prefix: /opt/conda
+
+  Updating specs:
+
+   - bioconda::ribodetector=0.3.3
+   - conda-forge::pytorch-gpu=2.7.1
+   - conda-forge::cuda-version=12.6
+   - conda-forge::procps-ng
+
+
+  Package                           Version  Build                               Channel          Size
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                       4.5  8_kmp_llvm                          conda-forge       8kB
+  + arm-variant                       1.2.0  sbsa                                conda-forge       7kB
+  + biopython                          1.88  py310h5b55623_0                     conda-forge       3MB
+  + bzip2                             1.0.8  h4777abc_10                         conda-forge     195kB
+  + ca-certificates              2026.11.20  hbd8a1cb_0                          conda-forge     124kB
+  + cpython                         3.10.22  py310hd8ed1ab_0                     conda-forge      51kB
+  + cuda-crt-tools                  12.6.85  h579c4fd_0                          conda-forge      27kB
+  + cuda-cudart                     12.6.77  h3ae8b8a_0                          conda-forge      23kB
+  + cuda-cudart_linux-aarch64       12.6.77  h3ae8b8a_0                          conda-forge     202kB
+  + cuda-cuobjdump                  12.6.77  h05609ea_1                          conda-forge     253kB
+  + cuda-cupti                      12.6.80  h5101a13_0                          conda-forge       2MB
+  + cuda-nvcc-tools                 12.6.85  h614329b_0                          conda-forge      20MB
+  + cuda-nvdisasm                   12.6.77  h5101a13_1                          conda-forge      50MB
+  + cuda-nvrtc                      12.6.85  h5101a13_0                          conda-forge      18MB
+  + cuda-nvtx                       12.6.77  h5101a13_0                          conda-forge      33kB
+  + cuda-nvvm-tools                 12.6.85  h614329b_0                          conda-forge      11MB
+  + cuda-version                       12.6  h7480c83_3                          conda-forge      21kB
+  + cudnn                         9.10.2.21  h0d6a024_0                          conda-forge      20kB
+  + filelock                         3.32.5  pyhd8ed1ab_0                        conda-forge      79kB
+  + fsspec                         2026.7.0  pyhd8ed1ab_0                        conda-forge     152kB
+  + gmp                               6.3.0  h4d6b352_3                          conda-forge     457kB
+  + gmpy2                             2.3.1  py310h71fc85e_0                     conda-forge     310kB
+  + jinja2                            3.1.6  pyhcf101f3_1                        conda-forge     121kB
+  + ld_impl_linux-aarch64            2.46.1  default_h1979696_103                conda-forge     905kB
+  + libabseil                    20250127.1  cxx17_h18dbdb1_0                    conda-forge       1MB
+  + libblas                          3.11.0  12_haddc8a3_openblas                conda-forge      18kB
+  + libcap                             2.78  hfcc8634_1                          conda-forge     109kB
+  + libcblas                         3.11.0  12_hd72aa62_openblas                conda-forge      18kB
+  + libcublas                      12.6.4.1  hd55a8e4_1                          conda-forge     268MB
+  + libcudnn                      9.10.2.21  h703c024_0                          conda-forge     527MB
+  + libcudnn-dev                  9.10.2.21  hbff9e36_0                          conda-forge      45kB
+  + libcudss                        0.6.0.5  hbff9e36_0                          conda-forge      36MB
+  + libcufft                       11.3.0.4  h5101a13_0                          conda-forge     164MB
+  + libcufile                      1.11.1.6  h71f41d1_4                          conda-forge     857kB
+  + libcurand                     10.3.7.77  h5101a13_0                          conda-forge      42MB
+  + libcusolver                    11.7.1.2  hd55a8e4_1                          conda-forge     100MB
+  + libcusparse                    12.5.4.2  h5101a13_0                          conda-forge     125MB
+  + libffi                            3.4.6  he21f813_1                          conda-forge      56kB
+  + libgcc                           16.2.0  h205dda4_7                          conda-forge     628kB
+  + libgcc-ng                        16.2.0  he9431aa_7                          conda-forge      29kB
+  + libgfortran                      16.2.0  he9431aa_7                          conda-forge      29kB
+  + libgfortran5                     16.2.0  hc864f27_7                          conda-forge       1MB
+  + liblapack                        3.11.0  12_h88aeb00_openblas                conda-forge      18kB
+  + liblzma                           5.8.3  he30d5cf_1                          conda-forge     126kB
+  + liblzma-devel                     5.8.3  he30d5cf_1                          conda-forge     491kB
+  + libmagma                          2.9.0  h3775071_6                          conda-forge     554MB
+  + libnl                            3.11.0  he30d5cf_1                          conda-forge     743kB
+  + libnsl                            2.0.1  h86ecc28_1                          conda-forge      35kB
+  + libnvjitlink                    12.9.86  h8f3c8d4_2                          conda-forge      30MB
+  + libopenblas                      0.3.34  pthreads_h4148b7d_2                 conda-forge       6MB
+  + libprotobuf                      5.29.3  h9267e96_3                          conda-forge       3MB
+  + libsqlite                        3.54.1  hd26f1b6_101                        conda-forge     978kB
+  + libstdcxx                        16.2.0  hef695bb_7                          conda-forge       6MB
+  + libsystemd0                       262.2  hd1ea486_2                          conda-forge     596kB
+  + libtorch                          2.7.1  cuda126_generic_hcb94e6f_200        conda-forge     545MB
+  + libudev1                          262.2  hd1ea486_2                          conda-forge     197kB
+  + libuuid                          2.42.4  hd6fdeab_1                          conda-forge      38kB
+  + libuv                            1.52.1  h80f16a2_1                          conda-forge     457kB
+  + libzlib                           1.3.2  hdc9db2a_3                          conda-forge      70kB
+  + llvm-openmp                      23.1.6  hde6636f_0                          conda-forge       6MB
+  + markupsafe                        3.0.3  py310h3b5aacf_1                     conda-forge      25kB
+  + mpc                               1.4.1  ha78d887_0                          conda-forge     121kB
+  + mpfr                              4.2.2  h4b21e80_1                          conda-forge       2MB
+  + mpmath                            1.4.1  pyhd8ed1ab_0                        conda-forge     465kB
+  + nccl                           2.32.7.1  h86acffb_0                          conda-forge     335MB
+  + ncurses                             6.6  h2b6f883_1                          conda-forge     955kB
+  + networkx                          3.4.2  pyh267e887_2                        conda-forge       1MB
+  + nomkl                               1.0  h5ca1d4c_0                          conda-forge       4kB
+  + numpy                             2.2.6  py310h6e5608f_0                     conda-forge       7MB
+  + onnxruntime                      1.29.0  py310hd6be154_0_cpu                 conda-forge      15MB
+  + openssl                           3.6.5  he6ad1d5_0                          conda-forge       4MB
+  + optree                           0.20.0  py310h9a681ba_0                     conda-forge     494kB
+  + packaging                          26.4  pyhc364b38_0                        conda-forge     123kB
+  + pandas                            2.3.3  py310hc97b22d_2                     conda-forge      12MB
+  + pip                              26.2.1  pyh8b19718_0                        conda-forge       1MB
+  + procps-ng                         4.0.6  h9388cd8_1                          conda-forge     640kB
+  + protobuf                         5.29.3  py310hdf4e476_0                     conda-forge     414kB
+  + pybind11                          3.1.0  pyh293190f_0                        conda-forge     255kB
+  + pybind11-global                   3.1.0  pyh648e204_0                        conda-forge     247kB
+  + python                           3.10.0  h2265c99_3_cpython                  conda-forge      27MB
+  + python-dateutil             2.9.0.post0  pyhe01879c_2                        conda-forge     233kB
+  + python-flatbuffers             25.12.19  pyh9d96877_0                        conda-forge      36kB
+  + python-tzdata                    2026.3  pyhd8ed1ab_0                        conda-forge     147kB
+  + python_abi                         3.10  9_cp310                             conda-forge       7kB
+  + pytorch                           2.7.1  cuda126_generic_py310_hcbaa44a_200  conda-forge      25MB
+  + pytorch-gpu                       2.7.1  cuda126_generic_hbf71451_200        conda-forge      48kB
+  + pytz                       2026.3.post1  pyhcf101f3_0                        conda-forge     201kB
+  + rdma-core                          66.0  h807d763_0                          conda-forge       1MB
+  + readline                            8.3  ha7194a6_1                          conda-forge     364kB
+  + ribodetector                      0.3.3  pyhdfd78af_0                        bioconda          1MB
+  + setuptools                       84.0.0  pyh332efcf_0                        conda-forge     524kB
+  + six                              1.17.0  pyhe01879c_1                        conda-forge      18kB
+  + sleef                             3.9.0  h049a880_1                          conda-forge       1MB
+  + sqlite                           3.54.1  h363059a_101                        conda-forge     226kB
+  + sympy                            1.14.0  pyh2585a3b_106                      conda-forge       5MB
+  + tk                               8.6.13  noxft_hf03c496_4                    conda-forge       4MB
+  + tqdm                             4.70.0  pyh8f84b5b_0                        conda-forge      98kB
+  + triton                            3.3.0  cuda126py310h1f31eff_1              conda-forge     172MB
+  + typing-extensions                4.16.0  h69aa097_0                          conda-forge      94kB
+  + typing_extensions                4.16.0  pyhcf101f3_0                        conda-forge      53kB
+  + tzdata                            2026e  h5d301ff_0                          conda-forge     119kB
+  + wheel                            0.48.0  pyhd8ed1ab_0                        conda-forge      35kB
+  + xz                                5.8.3  hd704e39_1                          conda-forge      23kB
+  + xz-gpl-tools                      5.8.3  hd704e39_1                          conda-forge      40kB
+  + xz-tools                          5.8.3  he30d5cf_1                          conda-forge     103kB
+  + zstd                              1.5.7  h9d15635_7                          conda-forge     615kB
+
+  Summary:
+
+  Install: 106 packages
+
+  Total download: 3GB
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking cuda-version-12.6-h7480c83_3
+Linking python_abi-3.10-9_cp310
+Linking nomkl-1.0-h5ca1d4c_0
+Linking arm-variant-1.2.0-sbsa
+Linking tzdata-2026e-h5d301ff_0
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+Linking cuda-cudart_linux-aarch64-12.6.77-h3ae8b8a_0
+Linking libzlib-1.3.2-hdc9db2a_3
+Linking llvm-openmp-23.1.6-hde6636f_0
+Linking cuda-crt-tools-12.6.85-h579c4fd_0
+Linking zstd-1.5.7-h9d15635_7
+Linking _openmp_mutex-4.5-8_kmp_llvm
+Linking ld_impl_linux-aarch64-2.46.1-default_h1979696_103
+Linking libgcc-16.2.0-h205dda4_7
+Linking liblzma-5.8.3-he30d5cf_1
+Linking tk-8.6.13-noxft_hf03c496_4
+Linking libsqlite-3.54.1-hd26f1b6_101
+Linking openssl-3.6.5-he6ad1d5_0
+Linking libuuid-2.42.4-hd6fdeab_1
+Linking libnsl-2.0.1-h86ecc28_1
+Linking libffi-3.4.6-he21f813_1
+Linking bzip2-1.0.8-h4777abc_10
+Linking libgcc-ng-16.2.0-he9431aa_7
+Linking libgfortran5-16.2.0-hc864f27_7
+Linking libcap-2.78-hfcc8634_1
+Linking libnl-3.11.0-he30d5cf_1
+Linking libuv-1.52.1-h80f16a2_1
+Linking ncurses-6.6-h2b6f883_1
+Linking libstdcxx-16.2.0-hef695bb_7
+Linking xz-tools-5.8.3-he30d5cf_1
+Linking xz-gpl-tools-5.8.3-hd704e39_1
+Linking liblzma-devel-5.8.3-he30d5cf_1
+Linking libgfortran-16.2.0-he9431aa_7
+Linking libudev1-262.2-hd1ea486_2
+Linking libsystemd0-262.2-hd1ea486_2
+Linking readline-8.3-ha7194a6_1
+Linking procps-ng-4.0.6-h9388cd8_1
+Linking cuda-nvdisasm-12.6.77-h5101a13_1
+Linking gmp-6.3.0-h4d6b352_3
+Linking cuda-nvvm-tools-12.6.85-h614329b_0
+Linking libnvjitlink-12.9.86-h8f3c8d4_2
+Linking sleef-3.9.0-h049a880_1
+Linking nccl-2.32.7.1-h86acffb_0
+Linking libcurand-10.3.7.77-h5101a13_0
+Linking libcufft-11.3.0.4-h5101a13_0
+Linking cuda-nvtx-12.6.77-h5101a13_0
+Linking cuda-nvrtc-12.6.85-h5101a13_0
+Linking cuda-cupti-12.6.80-h5101a13_0
+Linking cuda-cudart-12.6.77-h3ae8b8a_0
+Linking libabseil-20250127.1-cxx17_h18dbdb1_0
+Linking xz-5.8.3-hd704e39_1
+Linking libopenblas-0.3.34-pthreads_h4148b7d_2
+Linking rdma-core-66.0-h807d763_0
+Linking sqlite-3.54.1-h363059a_101
+Linking cuda-cuobjdump-12.6.77-h05609ea_1
+Linking mpfr-4.2.2-h4b21e80_1
+Linking cuda-nvcc-tools-12.6.85-h614329b_0
+Linking libcusparse-12.5.4.2-h5101a13_0
+Linking libcublas-12.6.4.1-hd55a8e4_1
+Linking libprotobuf-5.29.3-h9267e96_3
+Linking libblas-3.11.0-12_haddc8a3_openblas
+Linking libcufile-1.11.1.6-h71f41d1_4
+Linking python-3.10.0-h2265c99_3_cpython
+Linking mpc-1.4.1-ha78d887_0
+Linking libcudss-0.6.0.5-hbff9e36_0
+Linking libcudnn-9.10.2.21-h703c024_0
+Linking libcusolver-11.7.1.2-hd55a8e4_1
+Linking libcblas-3.11.0-12_hd72aa62_openblas
+Linking liblapack-3.11.0-12_h88aeb00_openblas
+Linking libcudnn-dev-9.10.2.21-hbff9e36_0
+Linking libmagma-2.9.0-h3775071_6
+Linking cudnn-9.10.2.21-h0d6a024_0
+Linking libtorch-2.7.1-cuda126_generic_hcb94e6f_200
+Linking setuptools-84.0.0-pyh332efcf_0
+Linking packaging-26.4-pyhc364b38_0
+Linking wheel-0.48.0-pyhd8ed1ab_0
+Linking pip-26.2.1-pyh8b19718_0
+Linking pybind11-global-3.1.0-pyh648e204_0
+Linking six-1.17.0-pyhe01879c_1
+Linking mpmath-1.4.1-pyhd8ed1ab_0
+Linking cpython-3.10.22-py310hd8ed1ab_0
+Linking pytz-2026.3.post1-pyhcf101f3_0
+Linking python-tzdata-2026.3-pyhd8ed1ab_0
+Linking typing_extensions-4.16.0-pyhcf101f3_0
+Linking networkx-3.4.2-pyh267e887_2
+Linking fsspec-2026.7.0-pyhd8ed1ab_0
+Linking filelock-3.32.5-pyhd8ed1ab_0
+Linking tqdm-4.70.0-pyh8f84b5b_0
+Linking python-flatbuffers-25.12.19-pyh9d96877_0
+Linking pybind11-3.1.0-pyh293190f_0
+Linking python-dateutil-2.9.0.post0-pyhe01879c_2
+Linking typing-extensions-4.16.0-h69aa097_0
+Linking markupsafe-3.0.3-py310h3b5aacf_1
+Linking gmpy2-2.3.1-py310h71fc85e_0
+Linking triton-3.3.0-cuda126py310h1f31eff_1
+Linking numpy-2.2.6-py310h6e5608f_0
+Linking protobuf-5.29.3-py310hdf4e476_0
+Linking optree-0.20.0-py310h9a681ba_0
+Linking pandas-2.3.3-py310hc97b22d_2
+Linking biopython-1.88-py310h5b55623_0
+Linking onnxruntime-1.29.0-py310hd6be154_0_cpu
+Linking jinja2-3.1.6-pyhcf101f3_1
+Linking sympy-1.14.0-pyh2585a3b_106
+Linking pytorch-2.7.1-cuda126_generic_py310_hcbaa44a_200
+Linking pytorch-gpu-2.7.1-cuda126_generic_hbf71451_200
+Linking ribodetector-0.3.3-pyhdfd78af_0
+
+Transaction finished
+
++ micromamba clean --all --yes
+Collect information..
+Cleaning index cache..
+Cleaning lock files..
+  Package file                                                Size
+────────────────────────────────────────────────────────────────────
+  /opt/conda/pkgs
+────────────────────────────────────────────────────────────────────
+
+  _openmp_mutex-4.5-8_kmp_llvm.conda                           8kB
+  arm-variant-1.2.0-sbsa.conda                                 7kB
+  biopython-1.88-py310h5b55623_0.conda                         3MB
+  bzip2-1.0.8-h4777abc_10.conda                              195kB
+  ca-certificates-2026.11.20-hbd8a1cb_0.conda                124kB
+  cpython-3.10.22-py310hd8ed1ab_0.conda                       51kB
+  cuda-crt-tools-12.6.85-h579c4fd_0.conda                     27kB
+  cuda-cudart-12.6.77-h3ae8b8a_0.conda                        23kB
+  cuda-cudart_linux-aarch64-12.6.77-h3ae8b8a_0.conda         202kB
+  cuda-cuobjdump-12.6.77-h05609ea_1.conda                    253kB
+  cuda-cupti-12.6.80-h5101a13_0.conda                          2MB
+  cuda-nvcc-tools-12.6.85-h614329b_0.conda                    20MB
+  cuda-nvdisasm-12.6.77-h5101a13_1.conda                      50MB
+  cuda-nvrtc-12.6.85-h5101a13_0.conda                         18MB
+  cuda-nvtx-12.6.77-h5101a13_0.conda                          33kB
+  cuda-nvvm-tools-12.6.85-h614329b_0.conda                    11MB
+  cuda-version-12.6-h7480c83_3.conda                          21kB
+  cudnn-9.10.2.21-h0d6a024_0.conda                            20kB
+  filelock-3.32.5-pyhd8ed1ab_0.conda                          79kB
+  fsspec-2026.7.0-pyhd8ed1ab_0.conda                         152kB
+  gmp-6.3.0-h4d6b352_3.conda                                 457kB
+  gmpy2-2.3.1-py310h71fc85e_0.conda                          310kB
+  jinja2-3.1.6-pyhcf101f3_1.conda                            121kB
+  ld_impl_linux-aarch64-2.46.1-default_h1979696_103.conda    905kB
+  libabseil-20250127.1-cxx17_h18dbdb1_0.conda                  1MB
+  libblas-3.11.0-12_haddc8a3_openblas.conda                   18kB
+  libcap-2.78-hfcc8634_1.conda                               109kB
+  libcblas-3.11.0-12_hd72aa62_openblas.conda                  18kB
+  libcublas-12.6.4.1-hd55a8e4_1.conda                        268MB
+  libcudnn-9.10.2.21-h703c024_0.conda                        527MB
+  libcudnn-dev-9.10.2.21-hbff9e36_0.conda                     45kB
+  libcudss-0.6.0.5-hbff9e36_0.conda                           36MB
+  libcufft-11.3.0.4-h5101a13_0.conda                         164MB
+  libcufile-1.11.1.6-h71f41d1_4.conda                        857kB
+  libcurand-10.3.7.77-h5101a13_0.conda                        42MB
+  libcusolver-11.7.1.2-hd55a8e4_1.conda                      100MB
+  libcusparse-12.5.4.2-h5101a13_0.conda                      125MB
+  libffi-3.4.6-he21f813_1.conda                               56kB
+  libgcc-16.2.0-h205dda4_7.conda                             628kB
+  libgcc-ng-16.2.0-he9431aa_7.conda                           29kB
+  libgfortran-16.2.0-he9431aa_7.conda                         29kB
+  libgfortran5-16.2.0-hc864f27_7.conda                         1MB
+  liblapack-3.11.0-12_h88aeb00_openblas.conda                 18kB
+  liblzma-5.8.3-he30d5cf_1.conda                             126kB
+  liblzma-devel-5.8.3-he30d5cf_1.conda                       491kB
+  libmagma-2.9.0-h3775071_6.conda                            554MB
+  libnl-3.11.0-he30d5cf_1.conda                              743kB
+  libnsl-2.0.1-h86ecc28_1.conda                               35kB
+  libnvjitlink-12.9.86-h8f3c8d4_2.conda                       30MB
+  libopenblas-0.3.34-pthreads_h4148b7d_2.conda                 6MB
+  libprotobuf-5.29.3-h9267e96_3.conda                          3MB
+  libsqlite-3.54.1-hd26f1b6_101.conda                        978kB
+  libstdcxx-16.2.0-hef695bb_7.conda                            6MB
+  libsystemd0-262.2-hd1ea486_2.conda                         596kB
+  libtorch-2.7.1-cuda126_generic_hcb94e6f_200.conda          545MB
+  libudev1-262.2-hd1ea486_2.conda                            197kB
+  libuuid-2.42.4-hd6fdeab_1.conda                             38kB
+  libuv-1.52.1-h80f16a2_1.conda                              457kB
+  libzlib-1.3.2-hdc9db2a_3.conda                              70kB
+  llvm-openmp-23.1.6-hde6636f_0.conda                          6MB
+  markupsafe-3.0.3-py310h3b5aacf_1.conda                      25kB
+  mpc-1.4.1-ha78d887_0.conda                                 121kB
+  mpfr-4.2.2-h4b21e80_1.conda                                  2MB
+  mpmath-1.4.1-pyhd8ed1ab_0.conda                            465kB
+  nccl-2.32.7.1-h86acffb_0.conda                             335MB
+  ncurses-6.6-h2b6f883_1.conda                               955kB
+  networkx-3.4.2-pyh267e887_2.conda                            1MB
+  nomkl-1.0-h5ca1d4c_0.tar.bz2                                 4kB
+  numpy-2.2.6-py310h6e5608f_0.conda                            7MB
+  onnxruntime-1.29.0-py310hd6be154_0_cpu.conda                15MB
+  openssl-3.6.5-he6ad1d5_0.conda                               4MB
+  optree-0.20.0-py310h9a681ba_0.conda                        494kB
+  packaging-26.4-pyhc364b38_0.conda                          123kB
+  pandas-2.3.3-py310hc97b22d_2.conda                          12MB
+  pip-26.2.1-pyh8b19718_0.conda                                1MB
+  procps-ng-4.0.6-h9388cd8_1.conda                           640kB
+  protobuf-5.29.3-py310hdf4e476_0.conda                      414kB
+  pybind11-3.1.0-pyh293190f_0.conda                          255kB
+  pybind11-global-3.1.0-pyh648e204_0.conda                   247kB
+  python-3.10.0-h2265c99_3_cpython.tar.bz2                    27MB
+  python-dateutil-2.9.0.post0-pyhe01879c_2.conda             233kB
+  python-flatbuffers-25.12.19-pyh9d96877_0.conda              36kB
+  python-tzdata-2026.3-pyhd8ed1ab_0.conda                    147kB
+  python_abi-3.10-9_cp310.conda                                7kB
+  pytorch-2.7.1-cuda126_generic_py310_hcbaa44a_200.conda      25MB
+  pytorch-gpu-2.7.1-cuda126_generic_hbf71451_200.conda        48kB
+  pytz-2026.3.post1-pyhcf101f3_0.conda                       201kB
+  rdma-core-66.0-h807d763_0.conda                              1MB
+  readline-8.3-ha7194a6_1.conda                              364kB
+  ribodetector-0.3.3-pyhdfd78af_0.conda                        1MB
+  setuptools-84.0.0-pyh332efcf_0.conda                       524kB
+  six-1.17.0-pyhe01879c_1.conda                               18kB
+  sleef-3.9.0-h049a880_1.conda                                 1MB
+  sqlite-3.54.1-h363059a_101.conda                           226kB
+  sympy-1.14.0-pyh2585a3b_106.conda                            5MB
+  tk-8.6.13-noxft_hf03c496_4.conda                             4MB
+  tqdm-4.70.0-pyh8f84b5b_0.conda                              98kB
+  triton-3.3.0-cuda126py310h1f31eff_1.conda                  172MB
+  typing-extensions-4.16.0-h69aa097_0.conda                   94kB
+  typing_extensions-4.16.0-pyhcf101f3_0.conda                 53kB
+  tzdata-2026e-h5d301ff_0.conda                              119kB
+  wheel-0.48.0-pyhd8ed1ab_0.conda                             35kB
+  xz-5.8.3-hd704e39_1.conda                                   23kB
+  xz-gpl-tools-5.8.3-hd704e39_1.conda                         40kB
+  xz-tools-5.8.3-he30d5cf_1.conda                            103kB
+  zstd-1.5.7-h9d15635_7.conda                                615kB
+
+  /root/.mamba/pkgs
+────────────────────────────────────────────────────────────────────
+
+
+  
+────────────────────────────────────────────────────────────────────
+
+  Total size:                                                  3GB
+Cleaning tarballs..
+Cleaning packages..
+INFO:    Adding labels
+INFO:    Adding environment to container
+INFO:    Adding testscript
+INFO:    Running testscript
+ribodetector 0.3.3
+torch 2.7.1 CUDA 12.6
+INFO:    Creating SIF file...
+INFO:    Build complete: /nobackup/proj/disk/bioinfo-benchmark/personal/epiombo/containers/gpu_arm64/ribodetector_0.3.3_cu126_arm64.sif
+== Parabricks ==
+aarch64
+GPU 0: NVIDIA GH200 120GB (UUID: GPU-b2328ec0-d7d1-84d0-0127-06371bc5ad00)
+Please visit https://docs.nvidia.com/clara/#parabricks for detailed documentation
+
+pbrun: 4.8.0-1
+== RiboDetector ==
+aarch64
+ribodetector 0.3.3
+torch 2.7.1 | CUDA 12.6 | GPU ok: True
+device: NVIDIA GH200 120GB
+archs : ['sm_50', 'sm_60', 'sm_61', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_89', 'sm_90', 'compute_90']
+Done. Images in /nobackup/proj/disk/bioinfo-benchmark/personal/epiombo/containers/gpu_arm64:
+total 11G
+-rwxrwxr-x 1 edpi01 pg_bioinfo-benchmark 5.5G Nov 30 17:05 clara-parabricks_4.8.0-1_arm64.sif
+-rwxr-xr-x 1 edpi01 pg_bioinfo-benchmark 4.8G Nov 30 17:37 ribodetector_0.3.3_cu126_arm64.sif

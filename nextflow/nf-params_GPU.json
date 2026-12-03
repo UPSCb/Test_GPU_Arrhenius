@@ -6,8 +6,10 @@
     "remove_ribo_rna": true,
     "save_non_ribo_reads": true,
     "skip_pseudo_alignment": true,
-    "skip_stringtie": false,
+    "skip_stringtie": true,
     "use_parabricks_star": true,
     "use_gpu_ribodetector": true,
-    "ribo_removal_tool": "ribodetector"
+    "ribo_removal_tool": "ribodetector",
+    "skip_qc": true,
+    "extra_star_align_args": "--num-streams-per-gpu 1 --memory-limit 60"
 }
