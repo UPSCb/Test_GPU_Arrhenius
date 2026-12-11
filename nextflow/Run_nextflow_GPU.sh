@@ -3,8 +3,8 @@
 #SBATCH -c 2
 #SBATCH -t 1-00:00:00
 #SBATCH -J nextflow_run
-#SBATCH -o nextflow.out
-#SBATCH -e nextflow.err
+#SBATCH -o nextflow_GPU.out
+#SBATCH -e nextflow_GPU.err
 
  module load buildtool-easybuild/.5.4.2-hpc9f23f9158 Nextflow/25.10.6
 
