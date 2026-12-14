@@ -28,5 +28,5 @@ nextflow run nf-core/rnaseq \
     -params-file nextflow/nf-params_GPU.json \
     -work-dir "${PROJ_DIR}/work_rnaseq" \
     --arrhenius_proj_dir ${PROJ_DIR} \
-    -with-trace -with-report report_run_GPU.html \
+    -with-trace -with-report report_run_GPU2.html \
     -resume
