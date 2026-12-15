@@ -10,7 +10,7 @@
 
 
 
-export PROJ_DIR="/nobackup/proj/disk/bioinfo-benchmark/personal/epiombo"
+export PROJ_DIR=$(realpath data)
 
 # Fail now rather than mid-run if the GPU images are missing
 ls -l "${PROJ_DIR}"/containers/gpu_arm64/clara-parabricks_4.8.0-1_arm64.sif \
@@ -28,5 +28,5 @@ nextflow run nf-core/rnaseq \
     -params-file nextflow/nf-params_GPU.json \
     -work-dir "${PROJ_DIR}/work_rnaseq" \
     --arrhenius_proj_dir ${PROJ_DIR} \
-    -with-trace -with-report report_run_GPU2.html \
+    -with-trace -with-report report_run_GPU.html \
     -resume
