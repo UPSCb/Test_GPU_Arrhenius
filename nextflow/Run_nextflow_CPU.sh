@@ -10,7 +10,7 @@
 
 
 
-export PROJ_DIR="/nobackup/proj/disk/bioinfo-benchmark/personal/epiombo"
+export PROJ_DIR=$(realpath data)
 
 
 

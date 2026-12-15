@@ -15,7 +15,7 @@
 set -euo pipefail
 
 # ---- edit -------------------------------------------------------------------
-PROJ_DIR="/nobackup/proj/disk/bioinfo-benchmark/personal/epiombo"                      # NOT under $HOME
+export PROJ_DIR=$(realpath data)                    # NOT under $HOME
 DEF_FILE=nextflow/ribodetector_gpu_arm64.def
 # -----------------------------------------------------------------------------
 
